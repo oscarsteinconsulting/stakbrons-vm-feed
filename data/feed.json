@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T04:46:18Z",
+ "generatedAt": "2026-12-13T05:13:39Z",
  "model": {
   "name": "Oscars funderingar (MSS + live-Elo)",
   "version": "1.2.0",
@@ -14,7 +14,7 @@
   "shrink": 0.7
  },
  "day": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "headline": "Vilodag — inga VM-matcher idag",
   "summary": "Vila benen. Statistiken och historiken finns i appen.",
   "matchCount": 0,
@@ -4842,7 +4842,7 @@
   }
  },
  "push": {
-  "title": "VM-vilodag 12 december",
+  "title": "VM-vilodag 13 december",
   "body": "Inga matcher idag."
  }
 }
