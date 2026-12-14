@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T15:34:47Z",
+ "generatedAt": "2026-12-14T16:00:27Z",
  "model": {
   "name": "Oscars funderingar (MSS + live-Elo)",
   "version": "1.2.0",
@@ -1635,355 +1635,8 @@
    ]
   },
   {
-   "date": "2026-06-28",
-   "matches": [
-    {
-     "id": "1028138816",
-     "kickoff": "2026-06-28T19:00:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "Sydafrika",
-     "away": "Kanada",
-     "homeFlag": "🇿🇦",
-     "awayFlag": "🇨🇦",
-     "channel": null,
-     "pHome": 0.153,
-     "pDraw": 0.251,
-     "pAway": 0.596,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 0.77,
-     "lambdaAway": 1.73,
-     "mssHome": 30.8,
-     "mssAway": 51.5,
-     "knockout": true,
-     "pAdvanceHome": 0.247,
-     "pAdvanceAway": 0.753
-    }
-   ]
-  },
-  {
-   "date": "2026-06-29",
-   "matches": [
-    {
-     "id": "1028151433",
-     "kickoff": "2026-06-29T17:00:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "Brasilien",
-     "away": "Japan",
-     "homeFlag": "🇧🇷",
-     "awayFlag": "🇯🇵",
-     "channel": null,
-     "pHome": 0.466,
-     "pDraw": 0.282,
-     "pAway": 0.253,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 1.48,
-     "lambdaAway": 1.02,
-     "mssHome": 79.5,
-     "mssAway": 59.7,
-     "knockout": true,
-     "pAdvanceHome": 0.623,
-     "pAdvanceAway": 0.377
-    },
-    {
-     "id": "1028163543",
-     "kickoff": "2026-06-29T20:30:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "Tyskland",
-     "away": "Paraguay",
-     "homeFlag": "🇩🇪",
-     "awayFlag": "🇵🇾",
-     "channel": null,
-     "pHome": 0.512,
-     "pDraw": 0.273,
-     "pAway": 0.215,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 1.57,
-     "lambdaAway": 0.93,
-     "mssHome": 79.8,
-     "mssAway": 44.3,
-     "knockout": true,
-     "pAdvanceHome": 0.67,
-     "pAdvanceAway": 0.33
-    },
-    {
-     "id": "1028151439",
-     "kickoff": "2026-06-30T01:00:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "Nederländerna",
-     "away": "Marocko",
-     "homeFlag": "🇳🇱",
-     "awayFlag": "🇲🇦",
-     "channel": null,
-     "pHome": 0.414,
-     "pDraw": 0.288,
-     "pAway": 0.298,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 1.37,
-     "lambdaAway": 1.13,
-     "mssHome": 69.6,
-     "mssAway": 61.6,
-     "knockout": true,
-     "pAdvanceHome": 0.567,
-     "pAdvanceAway": 0.433
-    }
-   ]
-  },
-  {
-   "date": "2026-06-30",
-   "matches": [
-    {
-     "id": "1028160926",
-     "kickoff": "2026-06-30T17:00:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "Elfenbenskusten",
-     "away": "Norge",
-     "homeFlag": "🇨🇮",
-     "awayFlag": "🇳🇴",
-     "channel": null,
-     "pHome": 0.18,
-     "pDraw": 0.262,
-     "pAway": 0.559,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 0.84,
-     "lambdaAway": 1.66,
-     "mssHome": 54.8,
-     "mssAway": 69.3,
-     "knockout": true,
-     "pAdvanceHome": 0.283,
-     "pAdvanceAway": 0.717
-    },
-    {
-     "id": "1028163544",
-     "kickoff": "2026-06-30T21:00:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "Frankrike",
-     "away": "Sverige",
-     "homeFlag": "🇫🇷",
-     "awayFlag": "🇸🇪",
-     "channel": null,
-     "pHome": 0.639,
-     "pDraw": 0.236,
-     "pAway": 0.125,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 1.82,
-     "lambdaAway": 0.68,
-     "mssHome": 83.9,
-     "mssAway": 59.1,
-     "knockout": true,
-     "pAdvanceHome": 0.791,
-     "pAdvanceAway": 0.209
-    },
-    {
-     "id": "1028172806",
-     "kickoff": "2026-07-01T02:05:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "Mexiko",
-     "away": "Ecuador",
-     "homeFlag": "🇲🇽",
-     "awayFlag": "🇪🇨",
-     "channel": null,
-     "pHome": 0.398,
-     "pDraw": 0.289,
-     "pAway": 0.313,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 1.34,
-     "lambdaAway": 1.16,
-     "mssHome": 58.8,
-     "mssAway": 60.6,
-     "knockout": true,
-     "pAdvanceHome": 0.549,
-     "pAdvanceAway": 0.451
-    }
-   ]
-  },
-  {
-   "date": "2026-07-01",
-   "matches": [
-    {
-     "id": "1028174897",
-     "kickoff": "2026-07-01T16:00:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "England",
-     "away": "DR Kongo",
-     "homeFlag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-     "awayFlag": "🇨🇩",
-     "channel": null,
-     "pHome": 0.835,
-     "pDraw": 0.14,
-     "pAway": 0.025,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 2.26,
-     "lambdaAway": 0.24,
-     "mssHome": 81.7,
-     "mssAway": 37.6,
-     "knockout": true,
-     "pAdvanceHome": 0.94,
-     "pAdvanceAway": 0.06
-    },
-    {
-     "id": "1028174914",
-     "kickoff": "2026-07-01T20:05:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "Belgien",
-     "away": "Senegal",
-     "homeFlag": "🇧🇪",
-     "awayFlag": "🇸🇳",
-     "channel": null,
-     "pHome": 0.481,
-     "pDraw": 0.279,
-     "pAway": 0.24,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 1.51,
-     "lambdaAway": 0.99,
-     "mssHome": 56.6,
-     "mssAway": 64.3,
-     "knockout": true,
-     "pAdvanceHome": 0.639,
-     "pAdvanceAway": 0.361
-    },
-    {
-     "id": "1028151416",
-     "kickoff": "2026-07-02T00:00:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "USA",
-     "away": "Bosnien",
-     "homeFlag": "🇺🇸",
-     "awayFlag": "🇧🇦",
-     "channel": null,
-     "pHome": 0.571,
-     "pDraw": 0.258,
-     "pAway": 0.171,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 1.68,
-     "lambdaAway": 0.82,
-     "mssHome": 58.3,
-     "mssAway": 39.8,
-     "knockout": true,
-     "pAdvanceHome": 0.729,
-     "pAdvanceAway": 0.271
-    }
-   ]
-  },
-  {
-   "date": "2026-07-02",
-   "matches": [
-    {
-     "id": "1028175698",
-     "kickoff": "2026-07-02T19:00:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "Spanien",
-     "away": "Österrike",
-     "homeFlag": "🇪🇸",
-     "awayFlag": "🇦🇹",
-     "channel": null,
-     "pHome": 0.75,
-     "pDraw": 0.188,
-     "pAway": 0.062,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 2.06,
-     "lambdaAway": 0.44,
-     "mssHome": 86.5,
-     "mssAway": 57.0,
-     "knockout": true,
-     "pAdvanceHome": 0.882,
-     "pAdvanceAway": 0.118
-    },
-    {
-     "id": "1028174886",
-     "kickoff": "2026-07-02T23:00:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "Portugal",
-     "away": "Kroatien",
-     "homeFlag": "🇵🇹",
-     "awayFlag": "🇭🇷",
-     "channel": null,
-     "pHome": 0.501,
-     "pDraw": 0.275,
-     "pAway": 0.224,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 1.55,
-     "lambdaAway": 0.95,
-     "mssHome": 74.9,
-     "mssAway": 61.7,
-     "knockout": true,
-     "pAdvanceHome": 0.659,
-     "pAdvanceAway": 0.341
-    },
-    {
-     "id": "1028175697",
-     "kickoff": "2026-07-03T03:00:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "Schweiz",
-     "away": "Algeriet",
-     "homeFlag": "🇨🇭",
-     "awayFlag": "🇩🇿",
-     "channel": null,
-     "pHome": 0.615,
-     "pDraw": 0.244,
-     "pAway": 0.14,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 1.77,
-     "lambdaAway": 0.73,
-     "mssHome": 64.0,
-     "mssAway": 50.4,
-     "knockout": true,
-     "pAdvanceHome": 0.77,
-     "pAdvanceAway": 0.23
-    }
-   ]
-  },
-  {
    "date": "2026-07-03",
    "matches": [
-    {
-     "id": "1028164518",
-     "kickoff": "2026-07-03T18:05:00Z",
-     "stage": "Sextondelsfinal",
-     "home": "Australien",
-     "away": "Egypten",
-     "homeFlag": "🇦🇺",
-     "awayFlag": "🇪🇬",
-     "channel": null,
-     "pHome": 0.405,
-     "pDraw": 0.289,
-     "pAway": 0.306,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 1.35,
-     "lambdaAway": 1.15,
-     "mssHome": 37.3,
-     "mssAway": 39.2,
-     "knockout": true,
-     "pAdvanceHome": 0.557,
-     "pAdvanceAway": 0.443
-    },
     {
      "id": "1028163495",
      "kickoff": "2026-07-03T22:00:00Z",
@@ -2108,29 +1761,6 @@
      "knockout": true,
      "pAdvanceHome": 0.569,
      "pAdvanceAway": 0.431
-    },
-    {
-     "id": "1028221801",
-     "kickoff": "2026-07-06T01:00:00Z",
-     "stage": "Åttondelsfinal",
-     "home": "Mexiko",
-     "away": "England",
-     "homeFlag": "🇲🇽",
-     "awayFlag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-     "channel": null,
-     "pHome": 0.139,
-     "pDraw": 0.243,
-     "pAway": 0.618,
-     "oddsHome": null,
-     "oddsDraw": null,
-     "oddsAway": null,
-     "lambdaHome": 0.72,
-     "lambdaAway": 1.78,
-     "mssHome": 58.8,
-     "mssAway": 81.7,
-     "knockout": true,
-     "pAdvanceHome": 0.227,
-     "pAdvanceAway": 0.773
     }
    ]
   },
@@ -3922,299 +3552,6 @@
    "scorers": null
   },
   {
-   "date": "2026-06-28",
-   "home": "Sydafrika",
-   "away": "Kanada",
-   "scoreHome": 0,
-   "scoreAway": 1,
-   "htHome": 0,
-   "htAway": 0,
-   "duration": "REGULAR",
-   "winner": "away",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Stephen Eustáquio",
-     "team": "Kanada"
-    }
-   ]
-  },
-  {
-   "date": "2026-06-29",
-   "home": "Brasilien",
-   "away": "Japan",
-   "scoreHome": 2,
-   "scoreAway": 1,
-   "htHome": 0,
-   "htAway": 1,
-   "duration": "REGULAR",
-   "winner": "home",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Kaishu Sano",
-     "team": "Japan"
-    },
-    {
-     "goals": 1,
-     "name": "Casemiro",
-     "team": "Brasilien"
-    },
-    {
-     "goals": 1,
-     "name": "Gabriel Martinelli",
-     "team": "Brasilien"
-    }
-   ]
-  },
-  {
-   "date": "2026-06-29",
-   "home": "Tyskland",
-   "away": "Paraguay",
-   "scoreHome": 1,
-   "scoreAway": 1,
-   "htHome": 0,
-   "htAway": 1,
-   "duration": "PENALTY_SHOOTOUT",
-   "winner": "away",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Julio Enciso",
-     "team": "Paraguay"
-    },
-    {
-     "goals": 1,
-     "name": "Kai Havertz",
-     "team": "Tyskland"
-    }
-   ]
-  },
-  {
-   "date": "2026-06-30",
-   "home": "Nederländerna",
-   "away": "Marocko",
-   "scoreHome": 1,
-   "scoreAway": 1,
-   "htHome": 0,
-   "htAway": 0,
-   "duration": "PENALTY_SHOOTOUT",
-   "winner": "away",
-   "scorers": null
-  },
-  {
-   "date": "2026-06-30",
-   "home": "Elfenbenskusten",
-   "away": "Norge",
-   "scoreHome": 1,
-   "scoreAway": 2,
-   "htHome": 0,
-   "htAway": 1,
-   "duration": "REGULAR",
-   "winner": "away",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Antonio Nusa",
-     "team": "Norge"
-    },
-    {
-     "goals": 1,
-     "name": "Amad Diallo",
-     "team": "Elfenbenskusten"
-    },
-    {
-     "goals": 1,
-     "name": "Erling Haaland",
-     "team": "Norge"
-    }
-   ]
-  },
-  {
-   "date": "2026-06-30",
-   "home": "Frankrike",
-   "away": "Sverige",
-   "scoreHome": 3,
-   "scoreAway": 0,
-   "htHome": 1,
-   "htAway": 0,
-   "duration": "REGULAR",
-   "winner": "home",
-   "scorers": [
-    {
-     "goals": 2,
-     "name": "Kylian Mbappé",
-     "team": "Frankrike"
-    },
-    {
-     "goals": 1,
-     "name": "Bradley Barcola",
-     "team": "Frankrike"
-    }
-   ]
-  },
-  {
-   "date": "2026-07-01",
-   "home": "Mexiko",
-   "away": "Ecuador",
-   "scoreHome": 2,
-   "scoreAway": 0,
-   "htHome": 2,
-   "htAway": 0,
-   "duration": "REGULAR",
-   "winner": "home",
-   "scorers": null
-  },
-  {
-   "date": "2026-07-01",
-   "home": "England",
-   "away": "DR Kongo",
-   "scoreHome": 2,
-   "scoreAway": 1,
-   "htHome": 0,
-   "htAway": 1,
-   "duration": "REGULAR",
-   "winner": "home",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Brian Cipenga",
-     "team": "DR Kongo"
-    },
-    {
-     "goals": 2,
-     "name": "Harry Kane",
-     "team": "England"
-    }
-   ]
-  },
-  {
-   "date": "2026-07-01",
-   "home": "Belgien",
-   "away": "Senegal",
-   "scoreHome": 2,
-   "scoreAway": 2,
-   "htHome": 0,
-   "htAway": 1,
-   "duration": "EXTRA_TIME",
-   "winner": "home",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Habib Diarra",
-     "team": "Senegal"
-    },
-    {
-     "goals": 1,
-     "name": "Ismaïla Sarr",
-     "team": "Senegal"
-    },
-    {
-     "goals": 1,
-     "name": "Romelu Lukaku",
-     "team": "Belgien"
-    },
-    {
-     "goals": 2,
-     "name": "Youri Tielemans",
-     "team": "Belgien"
-    }
-   ]
-  },
-  {
-   "date": "2026-07-02",
-   "home": "USA",
-   "away": "Bosnien",
-   "scoreHome": 2,
-   "scoreAway": 0,
-   "htHome": 1,
-   "htAway": 0,
-   "duration": "REGULAR",
-   "winner": "home",
-   "scorers": null
-  },
-  {
-   "date": "2026-07-02",
-   "home": "Spanien",
-   "away": "Österrike",
-   "scoreHome": 3,
-   "scoreAway": 0,
-   "htHome": 1,
-   "htAway": 0,
-   "duration": "REGULAR",
-   "winner": "home",
-   "scorers": [
-    {
-     "goals": 2,
-     "name": "Mikel Oyarzabal",
-     "team": "Spanien"
-    },
-    {
-     "goals": 1,
-     "name": "Pedro Porro",
-     "team": "Spanien"
-    }
-   ]
-  },
-  {
-   "date": "2026-07-02",
-   "home": "Portugal",
-   "away": "Kroatien",
-   "scoreHome": 2,
-   "scoreAway": 1,
-   "htHome": 0,
-   "htAway": 0,
-   "duration": "REGULAR",
-   "winner": "home",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Ivan Perisic",
-     "team": "Kroatien"
-    },
-    {
-     "goals": 1,
-     "name": "Cristiano Ronaldo",
-     "team": "Portugal"
-    },
-    {
-     "goals": 1,
-     "name": "Gonçalo Ramos",
-     "team": "Portugal"
-    }
-   ]
-  },
-  {
-   "date": "2026-07-03",
-   "home": "Schweiz",
-   "away": "Algeriet",
-   "scoreHome": 2,
-   "scoreAway": 0,
-   "htHome": 1,
-   "htAway": 0,
-   "duration": "REGULAR",
-   "winner": "home",
-   "scorers": null
-  },
-  {
-   "date": "2026-07-03",
-   "home": "Australien",
-   "away": "Egypten",
-   "scoreHome": 1,
-   "scoreAway": 1,
-   "htHome": 0,
-   "htAway": 1,
-   "duration": "PENALTY_SHOOTOUT",
-   "winner": "away",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Emam Ashour",
-     "team": "Egypten"
-    }
-   ]
-  },
-  {
    "date": "2026-07-03",
    "home": "Argentina",
    "away": "Kap Verde",
@@ -4322,18 +3659,6 @@
      "team": "Brasilien"
     }
    ]
-  },
-  {
-   "date": "2026-07-06",
-   "home": "Mexiko",
-   "away": "England",
-   "scoreHome": 2,
-   "scoreAway": 3,
-   "htHome": 1,
-   "htAway": 2,
-   "duration": "REGULAR",
-   "winner": "away",
-   "scorers": null
   },
   {
    "date": "2026-07-06",
@@ -4622,39 +3947,11 @@
  "progress": {
   "topp16": {
    "qualified": [
-    "Argentina",
-    "Belgien",
-    "Brasilien",
-    "Egypten",
-    "England",
-    "Frankrike",
-    "Kanada",
-    "Marocko",
-    "Mexiko",
-    "Norge",
-    "Paraguay",
-    "Portugal",
-    "Schweiz",
-    "Spanien",
-    "USA"
+    "Argentina"
    ],
    "eliminated": [
-    "Algeriet",
-    "Australien",
-    "Bosnien",
-    "DR Kongo",
-    "Ecuador",
-    "Elfenbenskusten",
-    "Japan",
     "Jordanien",
-    "Kap Verde",
-    "Kroatien",
-    "Nederländerna",
-    "Senegal",
-    "Sverige",
-    "Sydafrika",
-    "Tyskland",
-    "Österrike"
+    "Kap Verde"
    ]
   },
   "topp8": {
@@ -4662,7 +3959,6 @@
     "Argentina",
     "Belgien",
     "Colombia",
-    "England",
     "Frankrike",
     "Marocko",
     "Norge",
@@ -4674,11 +3970,16 @@
     "Australien",
     "Bosnien",
     "Brasilien",
+    "Curacao",
     "DR Kongo",
     "Ecuador",
     "Egypten",
     "Elfenbenskusten",
+    "England",
     "Ghana",
+    "Haiti",
+    "Irak",
+    "Iran",
     "Japan",
     "Jordanien",
     "Kanada",
@@ -4686,13 +3987,24 @@
     "Kroatien",
     "Mexiko",
     "Nederländerna",
+    "Nya Zeeland",
+    "Panama",
     "Paraguay",
     "Portugal",
+    "Qatar",
+    "Saudiarabien",
     "Senegal",
+    "Skottland",
     "Sverige",
     "Sydafrika",
+    "Sydkorea",
+    "Tjeckien",
+    "Tunisien",
+    "Turkiet",
     "Tyskland",
     "USA",
+    "Uruguay",
+    "Uzbekistan",
     "Österrike"
    ]
   },
@@ -4708,11 +4020,15 @@
     "Belgien",
     "Bosnien",
     "Brasilien",
+    "Curacao",
     "DR Kongo",
     "Ecuador",
     "Egypten",
     "Elfenbenskusten",
     "Ghana",
+    "Haiti",
+    "Irak",
+    "Iran",
     "Japan",
     "Jordanien",
     "Kanada",
@@ -4722,13 +4038,24 @@
     "Mexiko",
     "Nederländerna",
     "Norge",
+    "Nya Zeeland",
+    "Panama",
     "Paraguay",
     "Portugal",
+    "Qatar",
+    "Saudiarabien",
     "Senegal",
+    "Skottland",
     "Sverige",
     "Sydafrika",
+    "Sydkorea",
+    "Tjeckien",
+    "Tunisien",
+    "Turkiet",
     "Tyskland",
     "USA",
+    "Uruguay",
+    "Uzbekistan",
     "Österrike"
    ]
   },
