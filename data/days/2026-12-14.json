@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T20:11:16Z",
+ "generatedAt": "2026-12-14T20:39:50Z",
  "model": {
   "name": "Oscars funderingar (MSS + live-Elo)",
   "version": "1.2.0",
@@ -4476,7 +4476,18 @@
    "htAway": 1,
    "duration": "EXTRA_TIME",
    "winner": "away",
-   "scorers": null
+   "scorers": [
+    {
+     "goals": 1,
+     "name": "Andreas Schjelderup",
+     "team": "Norge"
+    },
+    {
+     "goals": 2,
+     "name": "Jude Bellingham",
+     "team": "England"
+    }
+   ]
   },
   {
    "date": "2026-07-12",
