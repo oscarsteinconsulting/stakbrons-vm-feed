@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T23:55:48Z",
+ "generatedAt": "2026-12-14T00:26:53Z",
  "model": {
   "name": "Oscars funderingar (MSS + live-Elo)",
   "version": "1.2.0",
@@ -3445,23 +3445,7 @@
    "htAway": 0,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Rubén Vargas",
-     "team": "Schweiz"
-    },
-    {
-     "goals": 1,
-     "name": "Johan Manzambi",
-     "team": "Schweiz"
-    },
-    {
-     "goals": 1,
-     "name": "Promise David",
-     "team": "Kanada"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-24",
@@ -3473,23 +3457,7 @@
    "htAway": 1,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Kerim Alajbegovic",
-     "team": "Bosnien"
-    },
-    {
-     "goals": 1,
-     "name": "Hassan Al-Haydos",
-     "team": "Qatar"
-    },
-    {
-     "goals": 1,
-     "name": "Ermin Mahmic",
-     "team": "Bosnien"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-24",
@@ -3501,33 +3469,7 @@
    "htAway": 2,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Achraf Hakimi",
-     "team": "Marocko"
-    },
-    {
-     "goals": 1,
-     "name": "Wilson Isidor",
-     "team": "Haiti"
-    },
-    {
-     "goals": 1,
-     "name": "Ismael Saibari",
-     "team": "Marocko"
-    },
-    {
-     "goals": 1,
-     "name": "Soufiane Rahimi",
-     "team": "Marocko"
-    },
-    {
-     "goals": 1,
-     "name": "Gessime Yassine",
-     "team": "Marocko"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-24",
@@ -3539,18 +3481,7 @@
    "htAway": 2,
    "duration": "REGULAR",
    "winner": "away",
-   "scorers": [
-    {
-     "goals": 2,
-     "name": "Vinícius Júnior",
-     "team": "Brasilien"
-    },
-    {
-     "goals": 1,
-     "name": "Matheus Cunha",
-     "team": "Brasilien"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-25",
@@ -3586,23 +3517,7 @@
    "htAway": 1,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Leroy Sané",
-     "team": "Tyskland"
-    },
-    {
-     "goals": 1,
-     "name": "Nilson Angulo",
-     "team": "Ecuador"
-    },
-    {
-     "goals": 1,
-     "name": "Gonzalo Plata",
-     "team": "Ecuador"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-25",
@@ -3614,13 +3529,7 @@
    "htAway": 1,
    "duration": "REGULAR",
    "winner": "away",
-   "scorers": [
-    {
-     "goals": 2,
-     "name": "Nicolas Pépé",
-     "team": "Elfenbenskusten"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-25",
@@ -3632,23 +3541,7 @@
    "htAway": 2,
    "duration": "REGULAR",
    "winner": "away",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Brian Brobbey",
-     "team": "Nederländerna"
-    },
-    {
-     "goals": 1,
-     "name": "Hazem Mastouri",
-     "team": "Tunisien"
-    },
-    {
-     "goals": 1,
-     "name": "Jan Paul van Hecke",
-     "team": "Nederländerna"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-25",
@@ -3660,18 +3553,7 @@
    "htAway": 0,
    "duration": "REGULAR",
    "winner": "draw",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Daizen Maeda",
-     "team": "Japan"
-    },
-    {
-     "goals": 1,
-     "name": "Anthony Elanga",
-     "team": "Sverige"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-26",
@@ -3707,23 +3589,7 @@
    "htAway": 3,
    "duration": "REGULAR",
    "winner": "away",
-   "scorers": [
-    {
-     "goals": 3,
-     "name": "Ousmane Dembélé",
-     "team": "Frankrike"
-    },
-    {
-     "goals": 1,
-     "name": "Thelo Aasgaard",
-     "team": "Norge"
-    },
-    {
-     "goals": 1,
-     "name": "Désiré Doué",
-     "team": "Frankrike"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-26",
@@ -3735,28 +3601,7 @@
    "htAway": 0,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Habib Diarra",
-     "team": "Senegal"
-    },
-    {
-     "goals": 1,
-     "name": "Ismaïla Sarr",
-     "team": "Senegal"
-    },
-    {
-     "goals": 2,
-     "name": "Pape Gueye",
-     "team": "Senegal"
-    },
-    {
-     "goals": 1,
-     "name": "Iliman Ndiaye",
-     "team": "Senegal"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-27",
@@ -3816,18 +3661,7 @@
    "htAway": 0,
    "duration": "REGULAR",
    "winner": "away",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Jude Bellingham",
-     "team": "England"
-    },
-    {
-     "goals": 1,
-     "name": "Harry Kane",
-     "team": "England"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-27",
@@ -3839,23 +3673,7 @@
    "htAway": 0,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Petar Sucic",
-     "team": "Kroatien"
-    },
-    {
-     "goals": 1,
-     "name": "Derrick Luckassen",
-     "team": "Ghana"
-    },
-    {
-     "goals": 1,
-     "name": "Nikola Vlasic",
-     "team": "Kroatien"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-27",
@@ -3879,23 +3697,7 @@
    "htAway": 1,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Eldor Shomurodov",
-     "team": "Uzbekistan"
-    },
-    {
-     "goals": 2,
-     "name": "Yoane Wissa",
-     "team": "DR Kongo"
-    },
-    {
-     "goals": 1,
-     "name": "Fiston Mayele",
-     "team": "DR Kongo"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-28",
@@ -3931,13 +3733,7 @@
    "htAway": 0,
    "duration": "REGULAR",
    "winner": "away",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Stephen Eustáquio",
-     "team": "Kanada"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-29",
