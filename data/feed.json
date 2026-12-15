@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T02:38:00Z",
+ "generatedAt": "2026-12-15T03:05:18Z",
  "model": {
   "name": "Oscars funderingar (MSS + live-Elo)",
   "version": "1.2.0",
@@ -4448,7 +4448,23 @@
    "htAway": 1,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": null
+   "scorers": [
+    {
+     "goals": 1,
+     "name": "Fabián Ruiz",
+     "team": "Spanien"
+    },
+    {
+     "goals": 1,
+     "name": "Charles De Ketelaere",
+     "team": "Belgien"
+    },
+    {
+     "goals": 1,
+     "name": "Mikel Merino",
+     "team": "Spanien"
+    }
+   ]
   },
   {
    "date": "2026-07-11",
