@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T22:08:41Z",
+ "generatedAt": "2026-12-16T22:36:08Z",
  "model": {
   "name": "Oscars funderingar (MSS + live-Elo)",
   "version": "1.2.0",
@@ -2504,7 +2504,18 @@
    "htAway": 1,
    "duration": "REGULAR",
    "winner": "draw",
-   "scorers": null
+   "scorers": [
+    {
+     "goals": 1,
+     "name": "Jovo Lukic",
+     "team": "Bosnien"
+    },
+    {
+     "goals": 1,
+     "name": "Cyle Larin",
+     "team": "Kanada"
+    }
+   ]
   },
   {
    "date": "2026-06-13",
@@ -2848,7 +2859,23 @@
    "htAway": 0,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": null
+   "scorers": [
+    {
+     "goals": 1,
+     "name": "Romano Schmid",
+     "team": "Österrike"
+    },
+    {
+     "goals": 1,
+     "name": "Ali Olwan",
+     "team": "Jordanien"
+    },
+    {
+     "goals": 1,
+     "name": "Marko Arnautovic",
+     "team": "Österrike"
+    }
+   ]
   },
   {
    "date": "2026-06-17",
@@ -2860,7 +2887,18 @@
    "htAway": 1,
    "duration": "REGULAR",
    "winner": "draw",
-   "scorers": null
+   "scorers": [
+    {
+     "goals": 1,
+     "name": "João Neves",
+     "team": "Portugal"
+    },
+    {
+     "goals": 1,
+     "name": "Yoane Wissa",
+     "team": "DR Kongo"
+    }
+   ]
   },
   {
    "date": "2026-06-17",
@@ -2872,7 +2910,33 @@
    "htAway": 2,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": null
+   "scorers": [
+    {
+     "goals": 2,
+     "name": "Harry Kane",
+     "team": "England"
+    },
+    {
+     "goals": 1,
+     "name": "Martin Baturina",
+     "team": "Kroatien"
+    },
+    {
+     "goals": 1,
+     "name": "Petar Musa",
+     "team": "Kroatien"
+    },
+    {
+     "goals": 1,
+     "name": "Jude Bellingham",
+     "team": "England"
+    },
+    {
+     "goals": 1,
+     "name": "Marcus Rashford",
+     "team": "England"
+    }
+   ]
   },
   {
    "date": "2026-06-17",
@@ -2884,7 +2948,13 @@
    "htAway": 0,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": null
+   "scorers": [
+    {
+     "goals": 1,
+     "name": "Caleb Yirenkyi",
+     "team": "Ghana"
+    }
+   ]
   },
   {
    "date": "2026-06-18",
