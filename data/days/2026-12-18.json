@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T20:08:38Z",
+ "generatedAt": "2026-12-18T20:38:15Z",
  "model": {
   "name": "Oscars funderingar (MSS + live-Elo)",
   "version": "1.2.0",
@@ -2738,13 +2738,7 @@
    "htAway": 1,
    "duration": "REGULAR",
    "winner": "draw",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Emam Ashour",
-     "team": "Egypten"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-15",
@@ -2756,18 +2750,7 @@
    "htAway": 0,
    "duration": "REGULAR",
    "winner": "draw",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Abdulelah Al-Amri",
-     "team": "Saudiarabien"
-    },
-    {
-     "goals": 1,
-     "name": "Maxi Araújo",
-     "team": "Uruguay"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-16",
