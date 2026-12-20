@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T19:59:13Z",
+ "generatedAt": "2026-12-20T20:27:09Z",
  "model": {
   "name": "Oscars funderingar (MSS + live-Elo)",
   "version": "1.2.0",
@@ -3949,7 +3949,23 @@
    "htAway": 1,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": null
+   "scorers": [
+    {
+     "goals": 1,
+     "name": "Kaishu Sano",
+     "team": "Japan"
+    },
+    {
+     "goals": 1,
+     "name": "Casemiro",
+     "team": "Brasilien"
+    },
+    {
+     "goals": 1,
+     "name": "Gabriel Martinelli",
+     "team": "Brasilien"
+    }
+   ]
   },
   {
    "date": "2026-06-29",
@@ -3961,7 +3977,18 @@
    "htAway": 1,
    "duration": "PENALTY_SHOOTOUT",
    "winner": "away",
-   "scorers": null
+   "scorers": [
+    {
+     "goals": 1,
+     "name": "Julio Enciso",
+     "team": "Paraguay"
+    },
+    {
+     "goals": 1,
+     "name": "Kai Havertz",
+     "team": "Tyskland"
+    }
+   ]
   },
   {
    "date": "2026-06-30",
