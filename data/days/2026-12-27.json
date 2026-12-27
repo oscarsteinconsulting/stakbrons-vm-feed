@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-27T14:36:09Z",
+ "generatedAt": "2026-12-27T15:03:42Z",
  "model": {
   "name": "Oscars funderingar (MSS + live-Elo)",
   "version": "1.2.0",
@@ -481,8 +481,8 @@
      "awayFlag": "🇳🇴",
      "channel": "TV4",
      "pHome": 0.071,
-     "pDraw": 0.18,
-     "pAway": 0.749,
+     "pDraw": 0.179,
+     "pAway": 0.75,
      "oddsHome": null,
      "oddsDraw": null,
      "oddsAway": null,
