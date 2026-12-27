@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-27T09:05:30Z",
+ "generatedAt": "2026-12-27T09:32:59Z",
  "model": {
   "name": "Oscars funderingar (MSS + live-Elo)",
   "version": "1.2.0",
@@ -180,9 +180,9 @@
      "homeFlag": "🇺🇸",
      "awayFlag": "🇵🇾",
      "channel": "TV4",
-     "pHome": 0.437,
+     "pHome": 0.436,
      "pDraw": 0.271,
-     "pAway": 0.292,
+     "pAway": 0.293,
      "oddsHome": null,
      "oddsDraw": null,
      "oddsAway": null,
@@ -715,9 +715,9 @@
      "homeFlag": "🇺🇸",
      "awayFlag": "🇦🇺",
      "channel": "SVT",
-     "pHome": 0.516,
+     "pHome": 0.515,
      "pDraw": 0.259,
-     "pAway": 0.225,
+     "pAway": 0.226,
      "oddsHome": null,
      "oddsDraw": null,
      "oddsAway": null,
@@ -1367,12 +1367,12 @@
      "channel": "TV4",
      "pHome": 0.296,
      "pDraw": 0.271,
-     "pAway": 0.433,
+     "pAway": 0.432,
      "oddsHome": null,
      "oddsDraw": null,
      "oddsAway": null,
-     "lambdaHome": 1.22,
-     "lambdaAway": 1.53,
+     "lambdaHome": 1.23,
+     "lambdaAway": 1.52,
      "mssHome": 67.4,
      "mssAway": 58.3
     }
@@ -1868,7 +1868,7 @@
      "homeFlag": "🇺🇸",
      "awayFlag": "🇧🇦",
      "channel": null,
-     "pHome": 0.571,
+     "pHome": 0.57,
      "pDraw": 0.258,
      "pAway": 0.171,
      "oddsHome": null,
@@ -1879,8 +1879,8 @@
      "mssHome": 58.3,
      "mssAway": 39.8,
      "knockout": true,
-     "pAdvanceHome": 0.729,
-     "pAdvanceAway": 0.271
+     "pAdvanceHome": 0.728,
+     "pAdvanceAway": 0.272
     }
    ]
   },
@@ -2171,7 +2171,7 @@
      "channel": null,
      "pHome": 0.282,
      "pDraw": 0.286,
-     "pAway": 0.431,
+     "pAway": 0.432,
      "oddsHome": null,
      "oddsDraw": null,
      "oddsAway": null,
@@ -2180,8 +2180,8 @@
      "mssHome": 58.3,
      "mssAway": 56.6,
      "knockout": true,
-     "pAdvanceHome": 0.414,
-     "pAdvanceAway": 0.586
+     "pAdvanceHome": 0.413,
+     "pAdvanceAway": 0.587
     }
    ]
   },
