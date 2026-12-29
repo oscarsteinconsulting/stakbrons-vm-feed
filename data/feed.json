@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T22:36:53Z",
+ "generatedAt": "2026-12-29T23:21:16Z",
  "model": {
   "name": "Oscars funderingar (MSS + live-Elo)",
   "version": "1.2.0",
@@ -2469,18 +2469,7 @@
    "htAway": 0,
    "duration": "REGULAR",
    "winner": "home",
-   "scorers": [
-    {
-     "goals": 1,
-     "name": "Julián Quiñones",
-     "team": "Mexiko"
-    },
-    {
-     "goals": 1,
-     "name": "Raúl Jiménez",
-     "team": "Mexiko"
-    }
-   ]
+   "scorers": null
   },
   {
    "date": "2026-06-12",
